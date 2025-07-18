@@ -9,8 +9,6 @@
 #### 💻 Code
 
 <details>
-<summary>MVVM</summary>
-<details>
 <summary>Model</summary>
 
 ```dart
@@ -52,7 +50,6 @@ Future<ApiResult<void>> submitSignup(String nickname) async {
 <summary>View Model</summary>
 </details>  
 
-</details>
 
 #### 📷 View
 
