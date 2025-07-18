@@ -11,7 +11,6 @@
 <details>
 <summary>Model</summary>
 ```dart
-<details>
 Future<ApiResult<void>> submitBuyerSignup({
     required BuyerSignupRequest request, 
   }) async {
@@ -30,7 +29,6 @@ Future<ApiResult<void>> submitBuyerSignup({
 
 ```
 
-</details>
 <details>
 <summary>View</summary>
 ``` dart
