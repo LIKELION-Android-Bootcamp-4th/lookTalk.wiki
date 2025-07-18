@@ -34,7 +34,10 @@ Future<ApiResult<void>> submitBuyerSignup({
  
 <details>
 <summary>View</summary>
+
+
 ``` dart
+
 onPressed: isAvailable && !isLoading
                 ? () async {
               final result = await signupViewModel.submitSignup(nickname);
@@ -49,6 +52,7 @@ onPressed: isAvailable && !isLoading
                 }
               }
             }
+
 ```
 </details>
 
