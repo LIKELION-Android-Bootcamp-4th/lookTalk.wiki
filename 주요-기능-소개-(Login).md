@@ -10,8 +10,9 @@
 
 <details>
 <summary>MVVM</summary>
-
+<details>
 <summary>Model</summary>
+</details>
 <details>
 <summary>View</summary>
 </details>
