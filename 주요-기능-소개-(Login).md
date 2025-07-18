@@ -57,7 +57,9 @@ onPressed: isAvailable && !isLoading
 </details>
 
 <details>
+
 <summary>View Model</summary>
+
 ```dart
 
 Future<ApiResult<void>> submitSignup(String nickname) async {
