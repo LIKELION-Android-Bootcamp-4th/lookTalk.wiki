@@ -10,7 +10,7 @@
 
 <details>
 <summary>Model</summary>
-```dart
+``` dart
 Future<ApiResult<void>> submitBuyerSignup({
     required BuyerSignupRequest request, 
   }) async {
