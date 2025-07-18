@@ -13,7 +13,7 @@
 <details>
 <summary>Model</summary>
 
-<code>  
+```dart
 
 Future<ApiResult<void>> submitSignup(String nickname) async {
     _isLoading = true;
@@ -41,8 +41,8 @@ Future<ApiResult<void>> submitSignup(String nickname) async {
     }
   }
 
+```
 
-</code>
 
 </details>
 <details>
