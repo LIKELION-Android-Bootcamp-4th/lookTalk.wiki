@@ -8,7 +8,9 @@
 
 #### 💻 Code
 
-<details><summary>Model</summary>
+<details>
+<summary>Model</summary>
+
 ```dart
 Future<ApiResult<void>> submitBuyerSignup({
     required BuyerSignupRequest request, 
@@ -26,9 +28,11 @@ Future<ApiResult<void>> submitBuyerSignup({
     return apiClient.submitBuyerSignup(request: request);
   }
 
-```
+</details>
+``` 
+<details>
 
-</details> <details><summary>View</summary>
+<summary>View</summary>
 ``` dart
 onPressed: isAvailable && !isLoading
                 ? () async {
