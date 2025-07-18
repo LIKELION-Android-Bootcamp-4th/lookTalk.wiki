@@ -9,11 +9,15 @@
 #### 💻 Code
 
 <details>
-<summary>코드 보기</summary>
+<summary>MVVM</summary>
 
-- MemberController.java  
-- MemberServiceImpl.java  
-- memberMapper.xml
+<summary>Model</summary>
+<details>
+<summary>View</summary>
+</details>
+<details>
+<summary>View Model</summary>
+</details>  
 
 </details>
 
