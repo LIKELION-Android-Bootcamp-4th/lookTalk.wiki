@@ -10,7 +10,50 @@
 
 <details>
 <summary>Model</summary>
+```dart
+Future<ApiResult<void>> submitBuyerSignup({
+    required BuyerSignupRequest request, 
+  }) async {
+    final response = await _dio.patch(
+      AuthEndpoints.buyerSignUp,
+      data: request.toJson()
+    );
+    return ApiResult.fromVoidResponse(response);
+  }
 
+Future<ApiResult<void>> submitBuyerSignup({
+    required BuyerSignupRequest request,
+  }) async {
+    return apiClient.submitBuyerSignup(request: request);
+  }
+
+
+
+```
+
+
+
+</details>
+<details>
+<summary>View</summary>
+onPressed: isAvailable && !isLoading
+                ? () async {
+              final result = await signupViewModel.submitSignup(nickname);
+
+              if (context.mounted) {
+                if (result.success) {
+                  CommonSnackBar.show(context, message: 'LookTalk에 오신 것을 환영해요!');
+
+                  context.go('/home');
+                } else {
+                  CommonSnackBar.show(context, message: '${result.message}');
+                }
+              }
+            }
+
+</details>
+<details>
+<summary>View Model</summary>
 ```dart
 
 Future<ApiResult<void>> submitSignup(String nickname) async {
@@ -41,13 +84,6 @@ Future<ApiResult<void>> submitSignup(String nickname) async {
 
 ```
 
-
-</details>
-<details>
-<summary>View</summary>
-</details>
-<details>
-<summary>View Model</summary>
 </details>  
 
 
