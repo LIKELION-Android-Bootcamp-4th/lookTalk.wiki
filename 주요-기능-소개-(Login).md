@@ -28,8 +28,8 @@ Future<ApiResult<void>> submitBuyerSignup({
     return apiClient.submitBuyerSignup(request: request);
   }
 
-</details>
-``` 
+```
+ 
 <details>
 
 <summary>View</summary>
