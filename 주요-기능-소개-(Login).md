@@ -29,7 +29,7 @@ Future<ApiResult<void>> submitBuyerSignup({
 
 ```
 
-<details>
+
 <summary>View</summary>
 ``` dart
 onPressed: isAvailable && !isLoading
