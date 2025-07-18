@@ -10,7 +10,31 @@
 
 <details>
 <summary>MVVM</summary>
+<summary><code>  Future<ApiResult<void>> submitSignup(String nickname) async {
+    _isLoading = true;
+    _errorMessage = null;
+    notifyListeners();
 
+    final request = BuyerSignupRequest(nickName: nickname);
+
+    try {
+      final result = await _repository.submitBuyerSignup(request: request);
+      _isLoading = false;
+      notifyListeners();
+      return result;
+    } catch (e) {
+      _isLoading = false;
+      _errorMessage = '회원가입 중 오류가 발생했습니다.';
+      notifyListeners();
+      return ApiResult(
+        success: false,
+        message: _errorMessage!,
+        data: null,
+        timestamp: DateTime.now(),
+        error: e.toString(),
+      );
+    }
+  }</code>
 <details>
 <summary>Model</summary>
 <summary>Code</summary>
