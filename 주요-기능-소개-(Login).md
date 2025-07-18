@@ -13,7 +13,9 @@
 <details>
 <summary>Model</summary>
 
-<code>  Future<ApiResult<void>> submitSignup(String nickname) async {
+<code>  
+
+Future<ApiResult<void>> submitSignup(String nickname) async {
     _isLoading = true;
     _errorMessage = null;
     notifyListeners();
@@ -37,7 +39,10 @@
         error: e.toString(),
       );
     }
-  }</code>
+  }
+
+
+</code>
 
 </details>
 <details>
