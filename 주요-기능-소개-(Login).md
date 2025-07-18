@@ -12,8 +12,7 @@
 <summary>MVVM</summary>
 <details>
 <summary>Model</summary>
-<details>
-<summary>Code</summary>
+
 <code>  Future<ApiResult<void>> submitSignup(String nickname) async {
     _isLoading = true;
     _errorMessage = null;
@@ -39,8 +38,7 @@
       );
     }
   }</code>
-</details>
-<summary>Code</summary>
+
 </details>
 <details>
 <summary>View</summary>
